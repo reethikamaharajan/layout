@@ -1,0 +1,179 @@
+.body1{
+    background-color: bisque;
+}
+.navbar1{
+    background-color: bisque;
+}
+.body1{
+    background-color: bisque;
+}
+.h1enhance{
+   color:#EFB9B2;
+}
+.atn{
+     clip-path: polygon(
+    0% 0%,       
+    100% 0%,     
+    85% 100%,    
+    0% 100%      
+     );
+     background-color: #b1b4b8;
+     border-color: #b1b4b8;
+     border-bottom: 2px solid #b1b4b8  ;
+
+}
+.ctn{
+  clip-path: polygon(
+   15% 0%,   
+    100% 0%,  
+    100% 100%,
+    0% 100%   
+  );
+  background-color: #EFB9B2;
+  border-color: #EFB9B2;
+     border-bottom: 2px solid #EFB9B2  ;
+     border-right: 2px solid #EFB9B2;
+     width:150px;
+}
+.enhance{
+    background-color: bisque;
+}
+.col1{
+    background-color: #EFB9B2;
+}
+.p1{
+    width:50px;
+    margin-left: 120px;
+}
+.free{
+    background-color: #EFB9B2;
+}
+.reviews{
+    margin-left: 100px;
+    background-color: rgb(234, 223, 223);
+    margin-right: 100px;
+}
+.pagination{
+    margin-left: 800px;
+    
+}
+.divine{
+color: #EFB9B2;
+}
+.dtn{
+    clip-path: polygon(
+    0% 0%,       
+    100% 0%,     
+    85% 100%,    
+    0% 100%      
+     );
+     width:300px;
+}
+.etn{
+background-color: #EFB9B2;
+width:300px;
+}
+.connected{
+    margin-left: 500px;
+}
+footer{
+    background-color: #EFB9B2;
+}
+.rupee{
+    margin-top: 30px;
+}
+.col3{
+    margin-right:400px;
+}
+.col3{
+    background-color:#E5C2AB;
+}
+.ftn{
+    margin-left: 40px;
+    padding:10px;
+    width:400px;
+    background-color: rgb(195, 164, 109);
+}
+.col4{
+    background-color:#E5C2AB ;
+}
+.gtn{
+    width:400px;
+    margin-left: 40px;
+}
+.htn{
+    margin-left: 550px;
+    width: 300px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.dandg{
+    margin-left: 50px;
+}
+.body2{
+    background-color: #FBF1E6;
+}
+.navbar2{
+    background-color: #FBF1E6;
+}
+.blog{
+    margin-left: 100px;
+}
+.blogs1{
+    margin-right: 100px;
+}
+.ad{
+    margin-right: 500px;
+}
+.ad1{
+    margin-right: 30px;
+}
+.form1{
+    background-color: bisque;
+}
+.form-check-label{
+    margin-right: 600px;
+}
+.jtn{
+    margin-right: 500px;
+    width:100px;
+    margin-top: 10px;
+}
+.ktn{
+    background-color:green;
+    width:300px;
+    padding:10px;
+}
+.map{
+    margin-left: 250px;
+    padding:20px;
+}
+.ltn{
+    background-color:#E5C2AB ;
+    width:300px;
+    color: white;
+    border:#E5C2AB;
+    padding:10px;
+    border-radius: 10px;
+}
+.sign{
+    color: #E5C2AB;
+}
+.form-control1{
+    width: 50%;
+}
+.log{
+    margin-left: 650px;
+}
+.login{
+    margin-top: 200px;
+}
+.log2{
+    padding:20px;
+}
+.log1{
+    margin-right: 500px;
+}
+.wel{
+    margin-left: 140px;
+}
